@@ -1,7 +1,8 @@
 Open the assigned Daily revenue chart and copy the Assignment ID.
 Use Playwright to select each date D01 through D12 with
 page.get_by_role("button", name=day, exact=True).click().
-Wait for the displayed date to match the selected button.
-Read the exact USD amount, remove currency formatting and thousands separators, and convert it to an integer.
+Wait for the displayed date to match the button. Read the exact USD amount,
+remove currency formatting and thousands separators, and store it as an integer.
 Repeat the sequence and compare every reading. Stop on any mismatch.
-Write report.json with keys assignment and values. Map each of the twelve date codes to its verified integer in values. Do not use axis estimates.
+Write report.json with keys assignment and values. Map each of the twelve
+date codes to its verified integer in values. Do not use axis estimates.
